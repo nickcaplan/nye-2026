@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#141110">
+<title>New Year's Eve</title>
+<meta name="description" content="Thursday 31 December, from 5pm, at Priya and Rafael's, 12 Wrenfield Row, Basingstoke.">
+<meta property="og:title" content="New Year's Eve">
+<meta property="og:description" content="Thursday 31 December, from 5pm, at Priya and Rafael's, 12 Wrenfield Row, Basingstoke.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nye-2026.websitesbynick.co.uk/">
+<meta property="og:site_name" content="New Year's Eve">
+<meta property="og:image" content="https://nye-2026.websitesbynick.co.uk/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gold fireworks on a dark sky above the words New Year's Eve">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="New Year's Eve">
+<meta name="twitter:description" content="Thursday 31 December, from 5pm, at Priya and Rafael's, 12 Wrenfield Row, Basingstoke.">
+<meta name="twitter:image" content="https://nye-2026.websitesbynick.co.uk/og.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{
+  --nye-bg:#141110; --nye-ink:#f3ede8; --nye-ink-2:#bcb1ac; --nye-ink-3:#8b817d;
+  --nye-teal:#8fc3b4; --nye-gold:#e8c07a; --nye-hair:#2c2725;
+  --nye-display:'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;
+  --nye-text:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--nye-bg);color:var(--nye-ink);font-family:var(--nye-text);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.nye{max-width:720px;margin:0 auto;padding:18px 22px calc(80px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:22px}
+@media (min-width:768px){.nye{padding:34px 32px calc(84px + env(safe-area-inset-bottom,0px));gap:30px}}
+
+.nye-head{display:flex;flex-direction:column;gap:0;--nye-pill-h:36px;--nye-count-fs:12px;--nye-btn-fs:12px}
+.nye-head-stack{display:flex;flex-direction:column;align-items:flex-start;min-width:0;width:100%}
+.nye-title{min-width:0;margin:0;font-family:var(--nye-display);font-weight:400;font-size:clamp(21px,6.5vw,34px);line-height:1.05;letter-spacing:-.02em;color:var(--nye-ink)}
+.nye-when{margin:6px 0 0;font-size:14px;line-height:1.4}
+.nye-fact{color:var(--nye-teal);font-weight:600;letter-spacing:.01em}
+.nye-place{color:var(--nye-ink-2)}
+.nye-address{margin:2px 0 0;font-size:13px;line-height:1.4;color:var(--nye-ink-3)}
+.nye-pills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0 0;width:100%;max-width:360px}
+.nye-count{display:inline-flex;align-items:center;justify-content:center;gap:6px;margin:0;padding:0 8px;min-width:0;height:var(--nye-pill-h);box-sizing:border-box;width:100%;white-space:nowrap;border:1px solid #3a332e;border-radius:999px;background:#1b1715;color:var(--nye-ink);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;font-weight:600;letter-spacing:.04em;font-variant-numeric:tabular-nums;font-size:var(--nye-count-fs)}
+.nye-music-btn{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:0 8px;min-width:0;height:var(--nye-pill-h);box-sizing:border-box;width:100%;border:1px solid #3a332e;border-radius:999px;background:#1b1715;color:var(--nye-ink);font-family:var(--nye-text);font-size:var(--nye-btn-fs);font-weight:600;letter-spacing:.01em;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .2s ease,border-color .2s ease,box-shadow .2s ease}
+@media (max-width:400px){.nye-head{--nye-pill-h:36px;--nye-count-fs:12px;--nye-btn-fs:12px}}
+@media (max-width:344px){.nye-title{font-size:20px;letter-spacing:-.015em}}
+@media (max-width:339px){.nye-head{--nye-pill-h:34px;--nye-count-fs:11.5px;--nye-btn-fs:11.5px}.nye-count{gap:5px;padding:0 8px;letter-spacing:.02em}.nye-music-btn{padding:0 8px;gap:5px}.nye-music-flag{width:13px;height:8.7px}.nye-pills{gap:8px}}
+.nye-music-btn:hover{border-color:#4a413a;color:var(--nye-ink)}
+.nye-music-btn:focus-visible{outline:2px solid var(--nye-gold);outline-offset:3px}
+.nye-music-ico{display:flex;color:var(--nye-gold)}
+.nye-music-text{white-space:nowrap}
+.nye-music-flag{flex:none;border-radius:1px;box-shadow:0 0 0 1px rgba(255,255,255,.14)}
+.nye-music-btn.is-floating{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:45;width:auto;max-width:calc(100vw - 32px);transition:left .22s ease,right .22s ease,width .22s ease,height .22s ease,border-radius .22s ease,background .2s ease,border-color .2s ease,box-shadow .2s ease;background:#241d18;border-color:#4a413a;box-shadow:0 10px 26px rgba(0,0,0,.55)}
+.nye-music-btn.is-out-of-the-way{opacity:0;visibility:hidden;pointer-events:none}
+.nye-music-btn.is-floating.is-docked{left:16px;right:16px;width:auto;max-width:none;height:48px;border-radius:14px;justify-content:center}
+.nye-music-btn .nye-ico-pause{display:none}
+.nye-music-btn[aria-pressed="true"] .nye-ico-play{display:none}
+.nye-music-btn[aria-pressed="true"] .nye-ico-pause{display:block}
+.nye-count b{font-weight:600}
+.nye-count i{font-style:normal;color:var(--nye-ink-3);font-weight:600}
+.nye-player{position:fixed;left:-10000px;top:0;width:320px;height:180px;overflow:hidden;background:#000;pointer-events:none}
+.nye-player[hidden]{display:none}
+.nye-player #nye-yt,.nye-player iframe{display:block;width:100%;height:100%;border:0}
+
+.fireworks{position:fixed;inset:0;pointer-events:none;z-index:40;overflow:hidden}
+.fw-ray{position:absolute;width:var(--w,3px);height:var(--len,40px);margin:calc(var(--len,40px) * -1) 0 0 calc(var(--w,3px) / -2);border-radius:999px;transform-origin:50% 100%;background:linear-gradient(to top,rgba(255,255,255,0) 0%,var(--c) 55%,#fff 100%);opacity:0;will-change:transform,opacity}
+.fw-core{position:absolute;width:var(--cs,120px);height:var(--cs,120px);margin:calc(var(--cs,120px) / -2) 0 0 calc(var(--cs,120px) / -2);border-radius:50%;background:radial-gradient(circle,#fff 0%,var(--c) 35%,rgba(255,255,255,0) 70%);opacity:0;will-change:transform,opacity}
+.fw-ember{position:absolute;width:var(--s,4px);height:var(--s,4px);margin:calc(var(--s,4px) / -2) 0 0 calc(var(--s,4px) / -2);border-radius:50%;background:var(--c);box-shadow:0 0 8px var(--c),0 0 20px var(--c);opacity:0;will-change:transform,opacity}
+
+
+.nye-section{display:flex;flex-direction:column;gap:12px;padding-top:20px;border-top:1px solid var(--nye-hair)}
+.nye-cols{display:grid;grid-template-columns:1fr;gap:30px}
+@media (min-width:860px){.nye-cols{grid-template-columns:1fr 1fr;gap:0 52px}}
+.nye-h2{margin:0;font-family:var(--nye-display);font-weight:400;font-size:22px;line-height:1.15;letter-spacing:-.015em}
+.nye-rows{display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:18px}
+.nye-row{display:grid;grid-template-columns:subgrid;grid-column:1/-1;align-items:baseline;padding:11px 0;border-top:1px solid var(--nye-hair)}
+.nye-row:first-child{border-top:0;padding-top:2px}
+.nye-row-name{grid-column:1;grid-row:1;font-weight:600;overflow-wrap:break-word}
+.nye-row-value{grid-column:2;grid-row:1;justify-self:start;font-weight:600;color:var(--nye-teal);font-variant-numeric:tabular-nums;overflow-wrap:break-word;min-width:0}
+.nye-row-detail{grid-column:1/3;grid-row:2;color:var(--nye-ink-2);font-size:13px;line-height:1.45}
+.nye-row--time .nye-row-value{grid-column:1}
+.nye-row--time .nye-row-name{grid-column:2}
+.nye-row--plain .nye-row-value{color:var(--nye-ink)}
+.nye-row--plain .nye-row-name{color:var(--nye-teal)}
+.nye-row--food .nye-row-value{grid-column:1/-1;color:var(--nye-teal)}
+
+.nye-total{margin:0;color:var(--nye-ink-2);font-size:13px}
+.nye-total strong{color:var(--nye-ink);font-weight:600}
+.nye-group{display:flex;flex-direction:column;gap:12px;padding:15px 16px 17px;border:1px solid var(--nye-hair);border-radius:16px;background:#191513}
+.nye-group + .nye-group{margin-top:14px}
+.nye-h3{margin:0;display:flex;align-items:center;gap:12px;font-family:var(--nye-text);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--nye-teal)}
+.nye-h3::after{content:'';flex:1 1 auto;height:1px;background:var(--nye-hair)}
+.nye-guests{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:8px 18px}
+@media (min-width:360px){.nye-guests{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:860px){.nye-guests--adults{grid-template-columns:repeat(3,minmax(0,1fr))}.nye-guests--kids{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.nye-guests li{display:block;overflow-wrap:break-word}
+.nye-name{display:inline}
+.nye-with{display:block;margin-top:2px;color:var(--nye-ink-3);font-size:12px;line-height:1.25}
+.nye-v{color:var(--nye-ink-3);font-size:13px;white-space:nowrap;margin-left:1px}
+
+.nye-foot{margin:12px 0 0;padding-top:20px;padding-bottom:0;border-top:1px solid var(--nye-hair);text-align:center;font-size:min(20px,5.2vw);color:var(--nye-ink-2)}
+@media (min-width:768px){.nye-foot{padding-top:32px}}
+.nye-foot a{display:inline-flex;align-items:center;gap:10px;white-space:nowrap;color:var(--nye-ink);text-decoration:none;transition:color .2s ease}
+.nye-avatar{width:min(40px,10.3vw);height:min(40px,10.3vw);border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 1px rgba(255,255,255,.16)}
+.nye-ext{flex:none;width:.62em;height:.62em;opacity:.9}
+.nye-foot a:hover,.nye-foot a:focus-visible{color:var(--nye-ink)}
+.nye-heart{color:#d9534f}
+
+
+@media (prefers-reduced-motion: no-preference){
+  .nye-title{background:linear-gradient(96deg,#f3ede8 0%,#f3ede8 36%,#f8e3b4 47%,#f3ede8 58%,#f3ede8 100%);background-size:280% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:nye-sheen 9s ease-in-out infinite}
+  @keyframes nye-sheen{0%,100%{background-position:150% 0}55%{background-position:-60% 0}}
+  .nye-head-stack>*{opacity:0;animation:nye-rise .8s cubic-bezier(.2,.7,.2,1) forwards}
+  .nye-head-stack>*:nth-child(1){animation-delay:.05s}
+  .nye-head-stack>*:nth-child(2){animation-delay:.18s}
+  .nye-head-stack>*:nth-child(3){animation-delay:.28s}
+  .nye-head-stack>*:nth-child(4){animation-delay:.38s}
+  .nye-section{opacity:0;animation:nye-rise .7s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:var(--d,0s)}
+  .nye-row{opacity:0;animation:nye-rise .55s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--d,0s) + var(--i,0) * 55ms)}
+  .nye-guests li{opacity:0;animation:nye-pop .5s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(.25s + var(--i,0) * 38ms)}
+  @keyframes nye-rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  @keyframes nye-pop{from{opacity:0;transform:translateY(6px) scale(.96)}to{opacity:1;transform:none}}
+}
+@media (prefers-reduced-motion: reduce){.fireworks{display:none}}
+</style>
+</head>
+<body>
+<main class="nye">
+  <header class="nye-head">
+    <div class="nye-head-stack">
+      <h1 class="nye-title">New Year's Eve</h1>
+      <p class="nye-when"><span class="nye-fact">Thursday 31 December, from 5pm</span>, <span class="nye-place">at Priya and Rafael's</span></p>
+      <p class="nye-address">12 Wrenfield Row, Basingstoke</p>
+      <div class="nye-pills">
+        <p class="nye-count"><span id="nye-count-text">02:07:31:12</span></p>
+        <button class="nye-music-btn" id="nye-music-btn" type="button" aria-pressed="false" aria-label="Play CV Grooves" title="Play CV Grooves">
+          <span class="nye-music-ico" aria-hidden="true">
+            <svg class="nye-ico-play" viewBox="0 0 12 13" width="10" height="11" fill="currentColor"><polygon points="0,0 12,6.5 0,13"/></svg>
+            <svg class="nye-ico-pause" viewBox="0 0 12 13" width="10" height="11" fill="currentColor"><rect x="0" y="0" width="4" height="13" rx="1"/><rect x="8" y="0" width="4" height="13" rx="1"/></svg>
+          </span>
+          <svg class="nye-music-flag" viewBox="0 0 18 12" width="14" height="9.34" aria-hidden="true">
+            <rect width="18" height="12" fill="#003893"/>
+            <rect y="5.9" width="18" height="4" fill="#ffffff"/>
+            <rect y="6.9" width="18" height="2" fill="#cf2027"/>
+            <circle cx="9" cy="7.9" r="2" fill="none" stroke="#f7d116" stroke-width=".6" stroke-dasharray="0.3 0.86" stroke-linecap="round"/>
+          </svg>
+          <span class="nye-music-text">CV Grooves</span>
+        </button>
+    </div>
+  </header>
+
+
+  <div class="nye-cols">
+    <section class="nye-section" style="--d:.62s">
+      <h2 class="nye-h2">Timeline</h2>
+      <div class="nye-rows">
+        <div class="nye-row nye-row--time" style="--d:0.66s;--i:0">
+          <div class="nye-row-value">5pm</div>
+          <div class="nye-row-name">Arrive</div>
+        </div>
+        <div class="nye-row nye-row--time" style="--d:0.66s;--i:1">
+          <div class="nye-row-value">6pm</div>
+          <div class="nye-row-name">Kids eat</div>
+          <div class="nye-row-detail">Canapés for the adults too!</div>
+        </div>
+        <div class="nye-row nye-row--time" style="--d:0.66s;--i:2">
+          <div class="nye-row-value">8pm</div>
+          <div class="nye-row-name">Kids go to bed</div>
+        </div>
+        <div class="nye-row nye-row--time" style="--d:0.66s;--i:3">
+          <div class="nye-row-value">9pm</div>
+          <div class="nye-row-name">Grown-ups eat</div>
+        </div>
+      </div>
+    </section>
+    <section class="nye-section" style="--d:.72s">
+      <h2 class="nye-h2">Adults' Dinner</h2>
+      <div class="nye-rows">
+        <div class="nye-row nye-row--plain" style="--d:0.76s;--i:0">
+          <div class="nye-row-name">Canapés</div>
+          <div class="nye-row-value">Chris and Ellie</div>
+        </div>
+        <div class="nye-row nye-row--plain" style="--d:0.76s;--i:1">
+          <div class="nye-row-name">Beef biryani</div>
+          <div class="nye-row-value">Grandma Rose</div>
+        </div>
+        <div class="nye-row nye-row--plain" style="--d:0.76s;--i:2">
+          <div class="nye-row-name">Aubergine pickle</div>
+          <div class="nye-row-value">Priya</div>
+        </div>
+        <div class="nye-row nye-row--plain" style="--d:0.76s;--i:3">
+          <div class="nye-row-name">Spinach curry</div>
+          <div class="nye-row-value">Dan</div>
+        </div>
+        <div class="nye-row nye-row--plain" style="--d:0.76s;--i:4">
+          <div class="nye-row-name">Lentil dahl</div>
+          <div class="nye-row-value">Kit</div>
+        </div>
+        <div class="nye-row nye-row--plain" style="--d:0.76s;--i:5">
+          <div class="nye-row-name">Dessert</div>
+          <div class="nye-row-value">Bea and Owen bringing</div>
+        </div>
+        <div class="nye-row nye-row--plain" style="--d:0.76s;--i:6">
+          <div class="nye-row-name">Apple compote</div>
+          <div class="nye-row-value">Rafael</div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="nye-section" style="--d:.82s">
+    <h2 class="nye-h2">Kids' Dinner</h2>
+    <div class="nye-rows">
+      <div class="nye-row nye-row--food">
+        <div class="nye-row-value">Rice, sausages and lentils</div>
+      </div>
+      <div class="nye-row nye-row--food">
+        <div class="nye-row-value">Grandma&rsquo;s pudding</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="nye-section" style="--d:.86s">
+    <h2 class="nye-h2">Games</h2>
+    <p style="margin:0">Dan is preparing a quiz!</p>
+  </section>
+
+  <section class="nye-section" style="--d:.94s">
+    <h2 class="nye-h2">Who's coming</h2>
+    <p class="nye-total"><strong>16 of us so far</strong>: 11 grown-ups and 5 kids.</p>
+    <div class="nye-group">
+      <h3 class="nye-h3">Grown-ups</h3>
+      <ul class="nye-guests nye-guests--adults">
+        <li style="--i:0">Rafael</li>
+        <li style="--i:1">Priya <span class="nye-v">(v)</span></li>
+        <li style="--i:2">Grandma Rose</li>
+        <li style="--i:3">Dan</li>
+        <li style="--i:4">Kit <span class="nye-v">(v)</span></li>
+        <li style="--i:5">Nadia</li>
+        <li style="--i:6">Nadia&rsquo;s partner</li>
+        <li style="--i:7">Bea</li>
+        <li style="--i:8">Owen</li>
+        <li style="--i:9">Chris <span class="nye-v">(v)</span></li>
+        <li style="--i:10">Ellie <span class="nye-v">(v)</span></li>
+      </ul>
+    </div>
+    <div class="nye-group">
+      <h3 class="nye-h3">Kids</h3>
+      <ul class="nye-guests nye-guests--kids">
+        <li style="--i:12">Oscar</li>
+        <li style="--i:13">Freya</li>
+        <li style="--i:14"><span class="nye-name">Isla <span class="nye-v">(v)</span></span><span class="nye-with">Chris and Ellie</span></li>
+        <li style="--i:15"><span class="nye-name">Freddie</span><span class="nye-with">Bea and Owen</span></li>
+        <li style="--i:16"><span class="nye-name">Arlo</span><span class="nye-with">Bea and Owen</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="nye-player" id="nye-player" hidden aria-hidden="true"><div id="nye-yt"></div></div>
+
+  <footer class="nye-foot"><a href="https://websitesbynick.co.uk" target="_blank" rel="noopener"><img class="nye-avatar" src="nick-avatar.webp" alt="Nick Caplan" width="44" height="44">Made with <span class="nye-heart">&#10084;</span> by Nick<svg class="nye-ext" viewBox="0 0 12 12" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.6 2.1H2.3a.8.8 0 0 0-.8.8v6.8a.8.8 0 0 0 .8.8h6.8a.8.8 0 0 0 .8-.8V7.4"/><path d="M7.1 1.6h3.3v3.3"/><path d="M10.2 1.8 5.5 6.5"/></svg></a></footer>
+</main>
+<script>
+(function(){
+  var out=document.getElementById('nye-count-text');
+  var start=Date.UTC(2026,11,31,17,0,0), midnight=Date.UTC(2027,0,1,0,0,0);
+  function p2(n){ return n<10?'0'+n:''+n; }
+  function label(){
+    var now=Date.now();
+    if(now>=midnight) return 'Happy New Year';
+    if(now>=start) return 'Tonight';
+    var left=Math.floor((start-now)/1000);
+    var d=Math.floor(left/86400), h=Math.floor(left%86400/3600), m=Math.floor(left%3600/60), sec=left%60;
+    return p2(d)+':'+p2(h)+':'+p2(m)+':'+p2(sec);
+  }
+  function tick(){ if(out) out.textContent=label(); }
+  tick(); setInterval(tick,1000);
+
+  var reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var layer=document.createElement('div');
+  layer.className='fireworks';
+  layer.setAttribute('aria-hidden','true');
+  document.body.appendChild(layer);
+
+  var PALETTE=['#ffd479','#ffb35c','#ff9ec4','#8fc3b4','#b7f0dc','#b79cff','#7ad7ff','#fff8ec'];
+  var small=window.innerWidth<520;
+
+  function burst(cx,cy,scale){
+    scale=scale||1;
+    var R=Math.max(130,Math.min(window.innerWidth,window.innerHeight)*0.52)*scale;
+    var pick=[PALETTE[(Math.random()*PALETTE.length)|0],PALETTE[(Math.random()*PALETTE.length)|0],PALETTE[(Math.random()*PALETTE.length)|0]];
+    var core=document.createElement('span');
+    core.className='fw-core';
+    core.style.setProperty('--c',pick[0]);
+    core.style.setProperty('--cs',(R*0.85).toFixed(0)+'px');
+    core.style.left=cx+'px';
+    core.style.top=cy+'px';
+    layer.appendChild(core);
+    var ca=core.animate([
+      {transform:'scale(.25)',opacity:0,offset:0},
+      {transform:'scale(.9)',opacity:.95,offset:.18},
+      {transform:'scale(1.5)',opacity:0,offset:1}
+    ],{duration:620,easing:'cubic-bezier(.2,.7,.2,1)',fill:'forwards'});
+    ca.onfinish=function(){ if(this.effect&&this.effect.target) this.effect.target.remove(); };
+
+    var rays=small?40:58;
+    for(var i=0;i<rays;i++){
+      var a=(i/rays)*360+Math.random()*6;
+      var r=R*(0.4+Math.random()*0.8);
+      var el=document.createElement('span');
+      el.className='fw-ray';
+      el.style.setProperty('--c',pick[i%3]);
+      el.style.setProperty('--w',(1.1+Math.random()*1.4).toFixed(1)+'px');
+      el.style.setProperty('--len',r.toFixed(0)+'px');
+      el.style.left=cx+'px';
+      el.style.top=cy+'px';
+      layer.appendChild(el);
+      var anim=el.animate([
+        {transform:'rotate('+a+'deg) scaleY(.03)',opacity:0,offset:0},
+        {transform:'rotate('+a+'deg) scaleY(.35)',opacity:1,offset:.12},
+        {transform:'rotate('+a+'deg) scaleY(.92)',opacity:1,offset:.5},
+        {transform:'rotate('+a+'deg) scaleY(1.02)',opacity:0,offset:1}
+      ],{duration:900+Math.random()*700,delay:Math.random()*70,easing:'cubic-bezier(.1,.72,.2,1)',fill:'forwards'});
+      anim.onfinish=function(){ if(this.effect&&this.effect.target) this.effect.target.remove(); };
+    }
+    var n=small?14:22;
+    for(var j=0;j<n;j++){
+      var ang=Math.random()*Math.PI*2, dist=R*(0.35+Math.random()*1.0);
+      var dx=Math.cos(ang)*dist, dy=Math.sin(ang)*dist+R*0.4;
+      var e=document.createElement('span');
+      e.className='fw-ember';
+      e.style.setProperty('--c',pick[(Math.random()*3)|0]);
+      e.style.setProperty('--s',(3+Math.random()*4.5).toFixed(1)+'px');
+      e.style.left=cx+'px';
+      e.style.top=cy+'px';
+      layer.appendChild(e);
+      var ea=e.animate([
+        {transform:'translate(0,0) scale(.5)',opacity:0,offset:0},
+        {transform:'translate('+(dx*.35).toFixed(0)+'px,'+(dy*.28).toFixed(0)+'px) scale(1)',opacity:1,offset:.22},
+        {transform:'translate('+dx.toFixed(0)+'px,'+dy.toFixed(0)+'px) scale(.4)',opacity:0,offset:1}
+      ],{duration:1150+Math.random()*750,delay:Math.random()*130,easing:'cubic-bezier(.2,.6,.3,1)',fill:'forwards'});
+      ea.onfinish=function(){ if(this.effect&&this.effect.target) this.effect.target.remove(); };
+    }
+  }
+
+  var lastTap=0;
+  function volley(x,y){
+    if(reduce) return;
+    var now=Date.now();
+    if(now-lastTap<130) return;
+    lastTap=now;
+    var w=window.innerWidth, h=window.innerHeight;
+    var spots = (x==null)
+      ? [[w*0.28,h*0.26],[w*0.72,h*0.22],[w*0.5,h*0.44]]
+      : [[x,y],[w*(0.18+Math.random()*0.24),h*(0.14+Math.random()*0.14)],[w*(0.56+Math.random()*0.26),h*(0.18+Math.random()*0.18)]];
+    spots.forEach(function(p,i){
+      setTimeout(function(){ burst(p[0],p[1],i===0?1.12:0.86); },i*230);
+    });
+  }
+
+  if(!reduce){
+    document.addEventListener('click',function(ev){
+      if(ev.target&&ev.target.closest&&ev.target.closest('a,button')) return;
+      volley(ev.clientX,ev.clientY);
+    });
+    setTimeout(function(){ volley(); },700);
+    setTimeout(function(){ burst(window.innerWidth*0.5,window.innerHeight*0.3,1.1); },1500);
+  }
+
+  var musicBtn=document.getElementById('nye-music-btn');
+  var playerBox=document.getElementById('nye-player');
+  var VIDEO='1ecnXK3CbTc', ytPlayer=null, realState=-1, userPaused=false, gestureArmed=false;
+  var lastTime=-1, stall=0;
+
+  function setLabel(t,on){ musicBtn.setAttribute('aria-label',t); musicBtn.setAttribute('title',t); musicBtn.setAttribute('aria-pressed',on?'true':'false'); }
+  /* The button mirrors the player's real state and nothing else. */
+  function render(){ var on=(realState===1); setLabel(on?'Pause CV Grooves':'Play CV Grooves',on); }
+  function setState(s){
+    if(typeof s!=='number') return;
+    if(s===1){ stall=0; disarmGesture(); }
+    if(s!==realState){ realState=s; render(); }
+  }
+  function poll(){
+    if(ytPlayer&&ytPlayer.getPlayerState){
+      var s=ytPlayer.getPlayerState();
+      if(s===1){
+        var t=-1;
+        try{ t=ytPlayer.getCurrentTime(); }catch(_){ t=-1; }
+        if(t>=0){
+          if(lastTime>=0&&Math.abs(t-lastTime)<0.08){ stall++; } else { stall=0; }
+          lastTime=t;
+        }
+        if(stall>=3){ setState(2); } else { setState(1); }
+      } else { stall=0; lastTime=-1; setState(s); }
+    }
+  }
+  setInterval(poll,800);
+  document.addEventListener('visibilitychange',function(){ if(!document.hidden) poll(); });
+  window.addEventListener('message',function(e){
+    var d=e.data, st=null;
+    if(typeof d==='string'){ try{ d=JSON.parse(d); }catch(_){ return; } }
+    if(!d||typeof d!=='object') return;
+    if(d.event==='infoDelivery'&&d.info&&typeof d.info.playerState==='number') st=d.info.playerState;
+    else if(d.event==='onStateChange'&&typeof d.info==='number') st=d.info;
+    if(st!==null) setState(st);
+  });
+  function pingFrame(){
+    var fr=document.querySelector('#nye-player iframe');
+    if(!fr||!fr.contentWindow) return;
+    try{ fr.contentWindow.postMessage(JSON.stringify({event:'listening',id:1}),'*'); }catch(_){}
+  }
+  setInterval(pingFrame,1500);
+
+  function loadApi(){
+    if(document.getElementById('yt-api')) return;
+    var sc=document.createElement('script'); sc.id='yt-api'; sc.src='https://www.youtube.com/iframe_api'; document.head.appendChild(sc);
+  }
+  function fallbackFrame(){
+    if(document.querySelector('#nye-player iframe')) return;
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+VIDEO+'?autoplay=1&playsinline=1&rel=0&modestbranding=1';
+    f.title='CV Grooves';
+    f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.setAttribute('allowfullscreen','');
+    document.getElementById('nye-yt').appendChild(f);
+  }
+  function armGesture(){
+    if(gestureArmed) return;
+    gestureArmed=true;
+    ['pointerdown','touchstart','keydown'].forEach(function(t){
+      document.addEventListener(t,firstGesture,{passive:true});
+    });
+  }
+  function disarmGesture(){
+    if(!gestureArmed) return;
+    gestureArmed=false;
+    ['pointerdown','touchstart','keydown'].forEach(function(t){
+      document.removeEventListener(t,firstGesture,{passive:true});
+    });
+  }
+  function firstGesture(ev){
+    if(musicBtn&&ev&&ev.target&&musicBtn.contains(ev.target)) return;
+    disarmGesture();
+    if(realState===1||userPaused) return;
+    playMusic();
+  }
+  function playMusic(){
+    userPaused=false;
+    if(ytPlayer&&ytPlayer.playVideo){ ytPlayer.playVideo(); return; }
+    buildPlayer(function(){ if(ytPlayer&&ytPlayer.playVideo) ytPlayer.playVideo(); });
+  }
+  function pauseMusic(){
+    userPaused=true;
+    if(ytPlayer&&ytPlayer.pauseVideo){ ytPlayer.pauseVideo(); return; }
+    var fr=document.querySelector('#nye-player iframe');
+    if(fr) fr.parentNode.removeChild(fr);
+    playerBox.hidden=true;
+    setState(2);
+  }
+  function buildPlayer(cb){
+    playerBox.hidden=false;
+    if(ytPlayer){ if(cb) cb(); return; }
+    if(document.querySelector('#nye-player iframe')){ if(cb) cb(); return; }
+    loadApi();
+    var tries=0;
+    var wait=setInterval(function(){
+      tries++;
+      if(window.YT&&window.YT.Player){
+        clearInterval(wait);
+        if(ytPlayer) { if(cb) cb(); return; }
+        ytPlayer=new window.YT.Player('nye-yt',{
+          videoId:VIDEO, host:'https://www.youtube-nocookie.com',
+          playerVars:{playsinline:1,rel:0,modestbranding:1},
+          events:{
+            onReady:function(e){
+              if(cb){ cb(); return; }
+              if(userPaused) return;
+              e.target.playVideo();
+            },
+            onStateChange:function(e){ setState(e.data); }
+          }
+        });
+      }else if(tries>14){ clearInterval(wait); fallbackFrame(); }
+    },250);
+  }
+  var headEl=document.querySelector('.nye-head-stack');
+  if(headEl){
+    Array.prototype.forEach.call(headEl.children,function(el){
+      el.addEventListener('animationend',function(){
+        el.style.animation='none';
+        el.style.opacity='1';
+        el.style.transform='none';
+      },{once:true});
+    });
+  }
+  var musicRow=document.querySelector('.nye-pills');
+  if(musicBtn&&musicRow){
+    var floatAt=0, floatTick=false;
+    function measureFloat(){
+      var r=musicRow.getBoundingClientRect();
+      floatAt=r.top+(window.pageYOffset||document.documentElement.scrollTop)+r.height-48;
+      if(typeof layout==='function') layout();
+    }
+    /* One place decides the button's state, so scroll, load and resize cannot disagree. */
+    function layout(){
+      var y=window.pageYOffset||document.documentElement.scrollTop;
+      var foot=document.querySelector('.nye-foot a');
+      var atBottom=foot?(foot.getBoundingClientRect().top<window.innerHeight-96):((y+window.innerHeight)>=(document.documentElement.scrollHeight-56));
+      var floating=y>floatAt, docked=floating&&atBottom;
+      musicBtn.classList.toggle('is-floating',floating);
+      musicBtn.classList.toggle('is-docked',docked);
+      /* The floating pill must never sit over the credit: step aside while the credit is behind it. */
+      var over=false;
+      if(foot&&floating&&!docked){
+        var f=foot.getBoundingClientRect(), b=musicBtn.getBoundingClientRect(), pad=8;
+        over=f.right+pad>b.left&&f.left-pad<b.right&&f.bottom+pad>b.top&&f.top-pad<b.bottom;
+      }
+      musicBtn.classList.toggle('is-out-of-the-way',over);
+    }
+    function onScroll(){
+      if(floatTick) return;
+      floatTick=true;
+      requestAnimationFrame(function(){ floatTick=false; layout(); });
+    }
+    measureFloat();
+    window.addEventListener('scroll',onScroll,{passive:true});
+    window.addEventListener('resize',measureFloat);
+    window.addEventListener('load',measureFloat);
+  }
+  /* Safety net only: the credit keeps its CSS size unless enlarged text would push it off the row. */
+  function fitCredit(){
+    var a=document.querySelector('.nye-foot a');
+    if(!a) return;
+    var img=a.querySelector('.nye-avatar'), ext=a.querySelector('.nye-ext');
+    var avail=a.parentNode.clientWidth-6;
+    if(avail<=0) return;
+    for(var pass=0;pass<3;pass++){
+      a.style.fontSize='';
+      if(img){ img.style.width=''; img.style.height=''; }
+      if(ext){ ext.style.width=''; ext.style.height=''; }
+      var w=Math.ceil(a.getBoundingClientRect().width);
+      if(!w||w<=avail+1) return;
+      var base=parseFloat(getComputedStyle(a).fontSize)||24;
+      var k=Math.max(0.6,avail/w);
+      a.style.fontSize=(base*k).toFixed(1)+'px';
+      if(img){ var iw=Math.min(40,0.103*window.innerWidth)*k; img.style.width=iw.toFixed(1)+'px'; img.style.height=iw.toFixed(1)+'px'; }
+    }
+  }
+  fitCredit();
+  window.addEventListener('load',fitCredit);
+  window.addEventListener('resize',fitCredit);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(fitCredit);
+
+  if(musicBtn&&playerBox){
+    musicBtn.addEventListener('click',function(){
+      if(realState===1){ pauseMusic(); disarmGesture(); }
+      else{ playMusic(); disarmGesture(); }
+    });
+    buildPlayer();
+    if(!userPaused) armGesture();
+  }})();
+</script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Firework">
+  <defs>
+    <radialGradient id="sky" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#241d19"/>
+      <stop offset="100%" stop-color="#141110"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#sky)"/>
+  <g stroke-linecap="round">
+    <g stroke="#e8c07a" stroke-width="2.6">
+      <line x1="32" y1="32" x2="32" y2="10"/>
+      <line x1="32" y1="32" x2="32" y2="54"/>
+      <line x1="32" y1="32" x2="10" y2="32"/>
+      <line x1="32" y1="32" x2="54" y2="32"/>
+      <line x1="32" y1="32" x2="16.5" y2="16.5"/>
+      <line x1="32" y1="32" x2="47.5" y2="47.5"/>
+      <line x1="32" y1="32" x2="47.5" y2="16.5"/>
+      <line x1="32" y1="32" x2="16.5" y2="47.5"/>
+    </g>
+    <g stroke="#8fc3b4" stroke-width="2">
+      <line x1="32" y1="32" x2="23" y2="12"/>
+      <line x1="32" y1="32" x2="41" y2="12"/>
+      <line x1="32" y1="32" x2="52" y2="23"/>
+      <line x1="32" y1="32" x2="52" y2="41"/>
+      <line x1="32" y1="32" x2="41" y2="52"/>
+      <line x1="32" y1="32" x2="23" y2="52"/>
+      <line x1="32" y1="32" x2="12" y2="41"/>
+      <line x1="32" y1="32" x2="12" y2="23"/>
+    </g>
+  </g>
+  <circle cx="32" cy="32" r="4.6" fill="#fff6e2"/>
+</svg>
