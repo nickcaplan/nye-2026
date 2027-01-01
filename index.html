@@ -6,9 +6,9 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#141110">
 <title>New Year's Eve</title>
-<meta name="description" content="Thursday 31 December, from 5pm, at Priya and Rafael's, 12 Wrenfield Row, Basingstoke.">
+<meta name="description" content="31 December, from 5pm, at Priya and Rafael's, 12 Wrenfield Row, Basingstoke.">
 <meta property="og:title" content="New Year's Eve">
-<meta property="og:description" content="Thursday 31 December, from 5pm, at Priya and Rafael's, 12 Wrenfield Row, Basingstoke.">
+<meta property="og:description" content="31 December, from 5pm, at Priya and Rafael's, 12 Wrenfield Row, Basingstoke.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nye-2026.websitesbynick.co.uk/">
 <meta property="og:site_name" content="New Year's Eve">
@@ -19,7 +19,7 @@
 <meta property="og:image:alt" content="Gold fireworks on a dark sky above the words New Year's Eve">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="New Year's Eve">
-<meta name="twitter:description" content="Thursday 31 December, from 5pm, at Priya and Rafael's, 12 Wrenfield Row, Basingstoke.">
+<meta name="twitter:description" content="31 December, from 5pm, at Priya and Rafael's, 12 Wrenfield Row, Basingstoke.">
 <meta name="twitter:image" content="https://nye-2026.websitesbynick.co.uk/og.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -135,11 +135,11 @@ body{margin:0;background:var(--nye-bg);color:var(--nye-ink);font-family:var(--ny
   <header class="nye-head">
     <div class="nye-head-stack">
       <h1 class="nye-title">New Year's Eve</h1>
-      <p class="nye-when"><span class="nye-fact">Thursday 31 December, from 5pm</span>, <span class="nye-place">at Priya and Rafael's</span></p>
+      <p class="nye-when"><span class="nye-fact"><span id="nye-day">Friday</span> 31 December, from 5pm</span>, <span class="nye-place">at Priya and Rafael's</span></p>
       <p class="nye-address">12 Wrenfield Row, Basingstoke</p>
       <div class="nye-pills">
         <p class="nye-count"><span id="nye-count-text">02:07:31:12</span></p>
-        <button class="nye-music-btn" id="nye-music-btn" type="button" aria-pressed="false" aria-label="Play CV Grooves" title="Play CV Grooves">
+        <button class="nye-music-btn" id="nye-music-btn" type="button" aria-pressed="false" aria-label="Play Party Vibes" title="Play Party Vibes">
           <span class="nye-music-ico" aria-hidden="true">
             <svg class="nye-ico-play" viewBox="0 0 12 13" width="10" height="11" fill="currentColor"><polygon points="0,0 12,6.5 0,13"/></svg>
             <svg class="nye-ico-pause" viewBox="0 0 12 13" width="10" height="11" fill="currentColor"><rect x="0" y="0" width="4" height="13" rx="1"/><rect x="8" y="0" width="4" height="13" rx="1"/></svg>
@@ -150,7 +150,7 @@ body{margin:0;background:var(--nye-bg);color:var(--nye-ink);font-family:var(--ny
             <rect y="6.9" width="18" height="2" fill="#cf2027"/>
             <circle cx="9" cy="7.9" r="2" fill="none" stroke="#f7d116" stroke-width=".6" stroke-dasharray="0.3 0.86" stroke-linecap="round"/>
           </svg>
-          <span class="nye-music-text">CV Grooves</span>
+          <span class="nye-music-text">Party Vibes</span>
         </button>
     </div>
   </header>
@@ -333,7 +333,18 @@ body{margin:0;background:var(--nye-bg);color:var(--nye-ink);font-family:var(--ny
 <script>
 (function(){
   var out=document.getElementById('nye-count-text');
-  var start=Date.UTC(2026,11,31,17,0,0), midnight=Date.UTC(2027,0,1,0,0,0);
+  /* The page always looks forward to the coming New Year's Eve, so it never goes stale. */
+  function nextParty(){
+    var now=Date.now(), y=new Date(now).getUTCFullYear(), jan1=Date.UTC(y,0,1,0,0,0);
+    if(now<jan1+6*3600000) return {start:Date.UTC(y-1,11,31,17,0,0), midnight:jan1};
+    return {start:Date.UTC(y,11,31,17,0,0), midnight:Date.UTC(y+1,0,1,0,0,0)};
+  }
+  var party=nextParty(), start=party.start, midnight=party.midnight;
+  var dayEl=document.getElementById('nye-day');
+  if(dayEl){
+    var NAMES=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+    dayEl.textContent=NAMES[new Date(start).getUTCDay()];
+  }
   function p2(n){ return n<10?'0'+n:''+n; }
   function label(){
     var now=Date.now();
@@ -460,7 +471,7 @@ body{margin:0;background:var(--nye-bg);color:var(--nye-ink);font-family:var(--ny
 
   function setLabel(t,on){ musicBtn.setAttribute('aria-label',t); musicBtn.setAttribute('title',t); musicBtn.setAttribute('aria-pressed',on?'true':'false'); }
   /* The button mirrors the player's real state and nothing else. */
-  function render(){ var on=(realState===1); setLabel(on?'Pause CV Grooves':'Play CV Grooves',on); }
+  function render(){ var on=(realState===1); setLabel(on?'Pause Party Vibes':'Play Party Vibes',on); }
   function setState(s){
     if(typeof s!=='number') return;
     if(s===1){ stall=0; disarmGesture(); }
@@ -505,7 +516,7 @@ body{margin:0;background:var(--nye-bg);color:var(--nye-ink);font-family:var(--ny
     if(document.querySelector('#nye-player iframe')) return;
     var f=document.createElement('iframe');
     f.src='https://www.youtube-nocookie.com/embed/'+VIDEO+'?autoplay=1&playsinline=1&rel=0&modestbranding=1';
-    f.title='CV Grooves';
+    f.title='Party Vibes';
     f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
     f.setAttribute('allowfullscreen','');
     document.getElementById('nye-yt').appendChild(f);
